@@ -1,0 +1,143 @@
+/* Paradise Nursery Landing Page and General Application Styles */
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Background image for the landing page with dark overlay */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), 
+                    url('https://images.unsplash.com/photo-1463936575829-25148e1db1b8?q=80&w=1920&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.landing-content {
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 40px 60px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease-out;
+}
+
+@media (max-width: 900px) {
+  .landing-content {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+}
+
+.landing-left {
+  flex: 1.2;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .landing-left {
+    text-align: center;
+  }
+}
+
+.landing-title-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.landing-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.2;
+  font-family: 'Outfit', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.landing-title span {
+  color: #4ade80;
+  display: block;
+}
+
+.landing-subtitle {
+  font-size: 1.2rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin-top: 15px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+}
+
+.landing-divider {
+  width: 80px;
+  height: 4px;
+  background-color: #4ade80;
+  margin: 20px 0;
+  border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+  .landing-divider {
+    margin: 20px auto;
+  }
+}
+
+.landing-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.get-started-btn {
+  background-color: #2c6b4f;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 15px 40px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(44, 107, 79, 0.4);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.get-started-btn:hover {
+  background-color: #3b8e68;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(59, 142, 104, 0.6);
+}
+
+.get-started-btn:active {
+  transform: translateY(-1px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
